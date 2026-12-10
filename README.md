@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Vivek5709/leetcode-vvk/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Vivek5709/leetcode-vvk/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/Vivek5709/leetcode-vvk/tree/master/0560-subarray-sum-equals-k) |
+| [0575-distribute-candies](https://github.com/Vivek5709/leetcode-vvk/tree/master/0575-distribute-candies) |
 | [1122-relative-sort-array](https://github.com/Vivek5709/leetcode-vvk/tree/master/1122-relative-sort-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Vivek5709/leetcode-vvk/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Vivek5709/leetcode-vvk/tree/master/2094-finding-3-digit-even-numbers) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Vivek5709/leetcode-vvk/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/Vivek5709/leetcode-vvk/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Vivek5709/leetcode-vvk/tree/master/0560-subarray-sum-equals-k) |
+| [0575-distribute-candies](https://github.com/Vivek5709/leetcode-vvk/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Vivek5709/leetcode-vvk/tree/master/0628-maximum-product-of-three-numbers) |
 | [0746-min-cost-climbing-stairs](https://github.com/Vivek5709/leetcode-vvk/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Vivek5709/leetcode-vvk/tree/master/0877-stone-game) |

@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vivek5709/leetcode-vvk/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Vivek5709/leetcode-vvk/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vivek5709/leetcode-vvk/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Vivek5709/leetcode-vvk/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Vivek5709/leetcode-vvk/tree/master/0198-house-robber) |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Vivek5709/leetcode-vvk/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Vivek5709/leetcode-vvk/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/Vivek5709/leetcode-vvk/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/Vivek5709/leetcode-vvk/tree/master/0189-rotate-array) |
 | [0367-valid-perfect-square](https://github.com/Vivek5709/leetcode-vvk/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Vivek5709/leetcode-vvk/tree/master/0405-convert-a-number-to-hexadecimal) |
@@ -430,4 +432,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Vivek5709/leetcode-vvk/tree/master/0322-coin-change) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Vivek5709/leetcode-vvk/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->

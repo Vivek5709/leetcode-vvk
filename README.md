@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Vivek5709/leetcode-vvk/tree/master/0033-search-in-rotated-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/Vivek5709/leetcode-vvk/tree/master/0222-count-complete-tree-nodes) |
+| [0300-longest-increasing-subsequence](https://github.com/Vivek5709/leetcode-vvk/tree/master/0300-longest-increasing-subsequence) |
 | [0367-valid-perfect-square](https://github.com/Vivek5709/leetcode-vvk/tree/master/0367-valid-perfect-square) |
 ## Bit Manipulation
 |  |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Vivek5709/leetcode-vvk/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Vivek5709/leetcode-vvk/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/Vivek5709/leetcode-vvk/tree/master/0283-move-zeroes) |
+| [0300-longest-increasing-subsequence](https://github.com/Vivek5709/leetcode-vvk/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Vivek5709/leetcode-vvk/tree/master/0322-coin-change) |
 | [0560-subarray-sum-equals-k](https://github.com/Vivek5709/leetcode-vvk/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/Vivek5709/leetcode-vvk/tree/master/0575-distribute-candies) |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Vivek5709/leetcode-vvk/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Vivek5709/leetcode-vvk/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Vivek5709/leetcode-vvk/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/Vivek5709/leetcode-vvk/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Vivek5709/leetcode-vvk/tree/master/0322-coin-change) |
 | [0746-min-cost-climbing-stairs](https://github.com/Vivek5709/leetcode-vvk/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Vivek5709/leetcode-vvk/tree/master/0877-stone-game) |
@@ -436,4 +439,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Vivek5709/leetcode-vvk/tree/master/0062-unique-paths) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Vivek5709/leetcode-vvk/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->

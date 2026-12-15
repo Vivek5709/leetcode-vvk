@@ -268,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Vivek5709/leetcode-vvk/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1678-goal-parser-interpretation](https://github.com/Vivek5709/leetcode-vvk/tree/master/1678-goal-parser-interpretation) |
 | [1773-count-items-matching-a-rule](https://github.com/Vivek5709/leetcode-vvk/tree/master/1773-count-items-matching-a-rule) |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/Vivek5709/leetcode-vvk/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1816-truncate-sentence](https://github.com/Vivek5709/leetcode-vvk/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/Vivek5709/leetcode-vvk/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/Vivek5709/leetcode-vvk/tree/master/1859-sorting-the-sentence) |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Vivek5709/leetcode-vvk/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Vivek5709/leetcode-vvk/tree/master/0877-stone-game) |
 | [1492-the-kth-factor-of-n](https://github.com/Vivek5709/leetcode-vvk/tree/master/1492-the-kth-factor-of-n) |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/Vivek5709/leetcode-vvk/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Vivek5709/leetcode-vvk/tree/master/1822-sign-of-the-product-of-an-array) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Vivek5709/leetcode-vvk/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Vivek5709/leetcode-vvk/tree/master/3622-check-divisibility-by-digit-sum-and-product) |

@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/Vivek5709/leetcode-vvk/tree/master/0096-unique-binary-search-trees) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Vivek5709/leetcode-vvk/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Vivek5709/leetcode-vvk/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Vivek5709/leetcode-vvk/tree/master/0129-sum-root-to-leaf-numbers) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/Vivek5709/leetcode-vvk/tree/master/0096-unique-binary-search-trees) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Vivek5709/leetcode-vvk/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Vivek5709/leetcode-vvk/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Vivek5709/leetcode-vvk/tree/master/0129-sum-root-to-leaf-numbers) |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/Vivek5709/leetcode-vvk/tree/master/0096-unique-binary-search-trees) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Vivek5709/leetcode-vvk/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Vivek5709/leetcode-vvk/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/Vivek5709/leetcode-vvk/tree/master/0450-delete-node-in-a-bst) |
@@ -310,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Vivek5709/leetcode-vvk/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Vivek5709/leetcode-vvk/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Vivek5709/leetcode-vvk/tree/master/0063-unique-paths-ii) |
+| [0096-unique-binary-search-trees](https://github.com/Vivek5709/leetcode-vvk/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vivek5709/leetcode-vvk/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Vivek5709/leetcode-vvk/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Vivek5709/leetcode-vvk/tree/master/0198-house-robber) |
@@ -324,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Vivek5709/leetcode-vvk/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Vivek5709/leetcode-vvk/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Vivek5709/leetcode-vvk/tree/master/0062-unique-paths) |
+| [0096-unique-binary-search-trees](https://github.com/Vivek5709/leetcode-vvk/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/Vivek5709/leetcode-vvk/tree/master/0189-rotate-array) |
 | [0367-valid-perfect-square](https://github.com/Vivek5709/leetcode-vvk/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Vivek5709/leetcode-vvk/tree/master/0405-convert-a-number-to-hexadecimal) |

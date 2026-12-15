@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/Vivek5709/leetcode-vvk/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/Vivek5709/leetcode-vvk/tree/master/0938-range-sum-of-bst) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Vivek5709/leetcode-vvk/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
+| [1992-find-all-groups-of-farmland](https://github.com/Vivek5709/leetcode-vvk/tree/master/1992-find-all-groups-of-farmland) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Vivek5709/leetcode-vvk/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Vivek5709/leetcode-vvk/tree/master/0547-number-of-provinces) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Vivek5709/leetcode-vvk/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0841-keys-and-rooms](https://github.com/Vivek5709/leetcode-vvk/tree/master/0841-keys-and-rooms) |
+| [1992-find-all-groups-of-farmland](https://github.com/Vivek5709/leetcode-vvk/tree/master/1992-find-all-groups-of-farmland) |
 ## Linked List
 |  |
 | ------- |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/Vivek5709/leetcode-vvk/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/Vivek5709/leetcode-vvk/tree/master/1920-build-array-from-permutation) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Vivek5709/leetcode-vvk/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1992-find-all-groups-of-farmland](https://github.com/Vivek5709/leetcode-vvk/tree/master/1992-find-all-groups-of-farmland) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Vivek5709/leetcode-vvk/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Vivek5709/leetcode-vvk/tree/master/2094-finding-3-digit-even-numbers) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Vivek5709/leetcode-vvk/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -350,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Vivek5709/leetcode-vvk/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/Vivek5709/leetcode-vvk/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Vivek5709/leetcode-vvk/tree/master/0073-set-matrix-zeroes) |
+| [1992-find-all-groups-of-farmland](https://github.com/Vivek5709/leetcode-vvk/tree/master/1992-find-all-groups-of-farmland) |
 ## Heap (Priority Queue)
 |  |
 | ------- |

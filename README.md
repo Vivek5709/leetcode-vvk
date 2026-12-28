@@ -285,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Vivek5709/leetcode-vvk/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Vivek5709/leetcode-vvk/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Vivek5709/leetcode-vvk/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3894-traffic-signal-color](https://github.com/Vivek5709/leetcode-vvk/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Vivek5709/leetcode-vvk/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Vivek5709/leetcode-vvk/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Vivek5709/leetcode-vvk/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/Vivek5709/leetcode-vvk/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Vivek5709/leetcode-vvk/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
@@ -355,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Vivek5709/leetcode-vvk/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Vivek5709/leetcode-vvk/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Vivek5709/leetcode-vvk/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3894-traffic-signal-color](https://github.com/Vivek5709/leetcode-vvk/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
